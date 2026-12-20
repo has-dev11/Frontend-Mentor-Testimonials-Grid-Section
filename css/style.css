@@ -74,7 +74,11 @@ body {
 }
 
 .daniel {
-    background-color: var(--Purple-500);
+  background-color: var(--purple-500);
+  background-image: url('./images/bg-pattern-quotation.svg');
+  background-repeat: no-repeat;
+  background-position: top right 1.5rem;
+  
 }
 .daniel .header img {
     border-color: var(--Purple-300);
